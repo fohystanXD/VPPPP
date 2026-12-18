@@ -1,0 +1,20 @@
+[package]
+name = "vein_miner"
+version = "1.0.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Vein Miner: break one log or ore and the whole tree or vein goes with it."
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+horizon-mod-sdk = { git = "https://github.com/WandersTest3/Pojarush_Test3" }
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+
+[workspace]

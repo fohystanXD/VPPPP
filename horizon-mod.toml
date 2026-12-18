@@ -1,0 +1,15 @@
+id = "vein_miner"
+name = "Vein Miner"
+version = "1.0.0"
+description = "Break a log with an axe and the whole tree comes down; break an ore with a pickaxe and the whole vein goes with it. Ores follow Fortune and Silk Touch. /veinminer turns it off or on for you."
+authors = ["fohystanXD"]
+api = "0.3"
+side = "server"
+capabilities = ["players", "storage", "world", "server-commands"]
+minecraft = "26.3"
+license = "MIT"
+
+[contact]
+homepage = "https://github.com/fohystanXD/veinminer"
+sources = "https://github.com/fohystanXD/veinminer"
+issues = "https://github.com/fohystanXD/veinminer/issues"
